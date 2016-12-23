@@ -3,7 +3,7 @@
   - [高级用法](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E9%AB%98%E7%BA%A7%E7%94%A8%E6%B3%95)
 - [获取新闻内容](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E5%86%85%E5%AE%B9)
 - [获取新闻评论](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E8%AF%84%E8%AE%BA)
-
+- [获取头条号文章](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E5%A4%B4%E6%9D%A1%E5%8F%B7%E6%96%87%E7%AB%A0)
 
 ## 获取指定类型的新闻
 ### 普通用法
@@ -227,5 +227,53 @@ http://www.toutiao.com/api/comment/list/?group_id=6364965628189327618&item_id=63
             }
         ]
     }
+}
+```
+
+## 获取头条号文章
+```
+http://www.toutiao.com/pgc/ma/?media_id=头条号&page_type=1&count=10&version=2&platform=pc&as=A1C548D5FDB17E6&cp=585DB1871ED64E1&max_behot_time=偏移量
+```
+例如获取 [国际在线](http://www.toutiao.com/m3232597584/) 的文章  
+```
+http://www.toutiao.com/pgc/ma/?media_id=3232597584&page_type=1&max_behot_time=0&count=10&version=2&platform=pc&as=A1C548D5FDB17E6&cp=585DB1871ED64E1
+```
+其中 `media_id` 可从上面的Api获取  
+得到的信息为  
+```
+{
+    "media_id": 3232597584,
+    "has_more": 1,
+    "next": {
+        "max_behot_time": 1482474718
+    },
+    "page_type": 1,
+    "message": "success",
+    "data": [
+        {
+            "play_effective_count": "0",
+            "gallery_pic_count": 0,
+            "go_detail_count": "62",
+            "title": "【老外谈】巴基斯坦专家：中央经济工作会议为2017年中国发展奠定基础",
+            "image_list": [
+                {
+                    "url": "http://p2.pstatp.com/list/13c5000a0fe801679b19",
+                    "pc_url": "http://p2.pstatp.com/list/194x108/13c5000a0fe801679b19"
+                }
+            ],
+            "abstract": "莎菲·哈里（巴基斯坦）一年一度的中央经济工作会议日前在北京召开。与会的领导人们总结中国在2016年的经济工作，并着眼于2017年的经济战略。",
+            "show_play_effective_count": 0,
+            "middle_mode": true,
+            "has_video": false,
+            "source_url": "http://www.toutiao.com/item/6367207970920464898/",
+            "datetime": "2016-12-23 16:06",
+            "live_status": "",
+            "more_mode": false,
+            "comments_count": "0",
+            "video_duration_str": "00:00",
+            "has_gallery": false,
+            "pc_image_url": "http://p2.pstatp.com/list/126x82/13c5000a0fe801679b19"
+        }
+    ]
 }
 ```
