@@ -151,6 +151,11 @@ http://toutiao.com/api/article/recent/?source=2&category=news_hot&as=A1051779073
 - `offset` 偏移量  
 - `_=` 指 `max_behot_time` 
 
+补充一个Api, 从手机版获取到的
+```
+http://m.toutiao.com/list/?tag=__all__&ac=wap&count=20&format=json_raw&as=A17538D54D106FF&cp=585DF0A65F0F1E1&min_behot_time=1482491618
+```
+
 ## 获取新闻内容
 ```
 http://m.toutiao.com/item_seo_url值/info/
