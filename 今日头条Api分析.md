@@ -1,11 +1,15 @@
-- [获取指定类型的新闻](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%8C%87%E5%AE%9A%E7%B1%BB%E5%9E%8B%E7%9A%84%E6%96%B0%E9%97%BB)
+- [获取新闻标题](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%8C%87%E5%AE%9A%E7%B1%BB%E5%9E%8B%E7%9A%84%E6%96%B0%E9%97%BB)
   - [普通用法](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E6%99%AE%E9%80%9A%E7%94%A8%E6%B3%95)
   - [高级用法](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E9%AB%98%E7%BA%A7%E7%94%A8%E6%B3%95)
-- [获取新闻内容](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E5%86%85%E5%AE%B9)
-- [获取新闻评论](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E8%AF%84%E8%AE%BA)
+- [获取新闻](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB)
+ - [获取新闻内容](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E5%86%85%E5%AE%B9)
+ - [获取新闻评论](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E8%AF%84%E8%AE%BA)
 - [获取头条号文章](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E5%A4%B4%E6%9D%A1%E5%8F%B7%E6%96%87%E7%AB%A0)
+- [获取段子](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/_edit#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90)
+ - [获取段子内容](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/_edit#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90%E5%86%85%E5%AE%B9)
+ - [获取段子评论](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/_edit#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90%E8%AF%84%E8%AE%BA)
 
-## 获取指定类型的新闻
+## 获取新闻标题
 ### 普通用法
 ```
 http://toutiao.com/api/article/recent/?source=2&category=类型&as=A1D5D87595C3287
@@ -156,7 +160,8 @@ http://toutiao.com/api/article/recent/?source=2&category=news_hot&as=A1051779073
 http://m.toutiao.com/list/?tag=__all__&ac=wap&count=20&format=json_raw&as=A17538D54D106FF&cp=585DF0A65F0F1E1&min_behot_time=1482491618
 ```
 
-## 获取新闻内容
+## 获取新闻
+### 获取新闻内容
 ```
 http://m.toutiao.com/item_seo_url值/info/
 ```
@@ -190,7 +195,7 @@ http://m.toutiao.com/i6364969235889783298/info/
 ```
 
 
-## 获取新闻评论
+### 获取新闻评论
 ```
 http://www.toutiao.com/api/comment/list/?group_id=头条号&item_id=文章号&offset=偏移量&count=数量
 ```
@@ -275,5 +280,165 @@ http://www.toutiao.com/pgc/ma/?media_id=3232597584&page_type=1&max_behot_time=0&
             "pc_image_url": "http://p2.pstatp.com/list/126x82/13c5000a0fe801679b19"
         }
     ]
+}
+```
+
+## 获取段子
+## 获取段子内容
+```
+http://www.toutiao.com/api/article/feed/?category=essay_joke&as=A115C8457F69B85&cp=585F294B8845EE1
+```
+得到的信息为  
+```
+{
+  "has_more": true,
+  "message": "success",
+  "data": [
+    {
+      "group": {
+        "text": "地铁上，一个怂孩子在那一直打他妈妈的手。然后他妈妈把手放在了小孩儿的脸上，怂孩子又使劲要打过去，结果他妈妈突然把手给撤开了。就听啪的一声然后就没有然后了。",
+        "create_time": 1483004786,
+        "id": 53368972910,
+        "favorite_count": 78,
+        "go_detail_count": 43711,
+        "user_favorite": 0,
+        "share_type": 1,
+        "is_can_share": 1,
+        "comment_count": 81,
+        "share_url": "http://m.neihanshequ.com/share/group/53368972910/?iid=0&amp;app=joke_essay",
+        "label": 1,
+        "content": "地铁上，一个怂孩子在那一直打他妈妈的手。然后他妈妈把手放在了小孩儿的脸上，怂孩子又使劲要打过去，结果他妈妈突然把手给撤开了。就听啪的一声然后就没有然后了。",
+        "category_type": 1,
+        "id_str": "53368972910",
+        "media_type": 0,
+        "share_count": 119,
+        "type": 3,
+        "status": 112,
+        "has_comments": 1,
+        "user_bury": 0,
+        "status_desc": "热门投稿",
+        "user": {
+          "is_following": false,
+          "avatar_url": "http://p3.pstatp.com/thumb/1353000081efff334e3e",
+          "user_id": 6088312852,
+          "name": "蓝筱蝶",
+          "user_verified": false
+        },
+        "user_digg": 0,
+        "online_time": 1483004786,
+        "category_name": "内涵段子",
+        "category_visible": false,
+        "bury_count": 248,
+        "is_anonymous": false,
+        "repin_count": 78,
+        "digg_count": 7537,
+        "has_hot_comments": 1,
+        "user_repin": 0,
+        "activity": {},
+        "group_id": 53368972910,
+        "category_id": 1
+      },
+      "comments": [
+        {
+          "status": 5,
+          "user_profile_url": "",
+          "is_digg": 0,
+          "user_id": 3126306787,
+          "description": "",
+          "bury_count": 0,
+          "avatar_url": "http://p3.pstatp.com/thumb/1354000a27104141c471",
+          "text": "这个故事，告诉了我们，不要坐地铁",
+          "comment_id": 53372167364,
+          "user_verified": false,
+          "digg_count": 11343,
+          "user_profile_image_url": "http://p3.pstatp.com/thumb/1354000a27104141c471",
+          "platform_id": "feifei",
+          "platform": "feifei",
+          "create_time": 1483011406,
+          "user_digg": 0,
+          "group_id": 53368972910,
+          "user_name": "哈哈1个大开心",
+          "id": 53372167364,
+          "user_bury": 0
+        }
+      ],
+      "type": 1,
+      "display_time": 1483101547,
+      "online_time": 1483101547
+    }
+  ],
+  "next": {
+    "max_behot_time": 1483101547
+  }
+}
+```
+
+### 获取段子评论
+```
+http://www.toutiao.com/group/段子ID/comments/?count=总数&offset=偏移量&item_id=0&format=json
+```
+例如  
+```
+http://www.toutiao.com/group/53404620593/comments/?count=20&offset=0&item_id=0&format=json
+```
+其中 `段子ID` 可从上面的Api获取  
+得到的信息为  
+```
+{
+    "message": "success",
+    "data": {
+        "comment_pagination": {
+            "count": 1,
+            "total_count": 75,
+            "url_fmt": "?offset=%s&amp;count=%s",
+            "offset": 0
+        },
+        "group": {
+            "status": 1,
+            "type": 3,
+            "id": 53404620593,
+            "_id": 892139876
+        },
+        "comments": [
+            {
+                "status": 1,
+                "user_uid": null,
+                "description": "这个用户很懒，神马都木有写",
+                "reply_to_user_name": null,
+                "reply_to_user_verified": null,
+                "text": "抽烟害人害己",
+                "target_id": null,
+                "forum_id": 0,
+                "reply_count": 1,
+                "reply_to_user_id": null,
+                "is_blocked": 0,
+                "user_verified": false,
+                "user_followers_count": 0,
+                "is_blocking": 0,
+                "user_id": 5874570453,
+                "bury_count": 0,
+                "type": 2,
+                "digg_count": 405,
+                "id": 53409568162,
+                "platform_id": 0,
+                "rate_score": 0,
+                "create_time": 1483093293,
+                "user_name": "今天回家吃晚饭",
+                "user_profile_image_url": "http://p9.pstatp.com/thumb/bc3000463d913c1744c"
+            }
+        ],
+        "page_display_range": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "page": 1,
+        "page_size": 1,
+        "page_last": 75
+    }
 }
 ```
