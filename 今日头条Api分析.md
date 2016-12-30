@@ -1,13 +1,13 @@
-- [获取新闻标题](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%8C%87%E5%AE%9A%E7%B1%BB%E5%9E%8B%E7%9A%84%E6%96%B0%E9%97%BB)
+- [获取新闻标题](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E6%A0%87%E9%A2%98)
   - [普通用法](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E6%99%AE%E9%80%9A%E7%94%A8%E6%B3%95)
   - [高级用法](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E9%AB%98%E7%BA%A7%E7%94%A8%E6%B3%95)
-- [获取新闻](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB)
+- [获取新闻](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB)
  - [获取新闻内容](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E5%86%85%E5%AE%B9)
  - [获取新闻评论](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E6%96%B0%E9%97%BB%E8%AF%84%E8%AE%BA)
 - [获取头条号文章](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90#%E8%8E%B7%E5%8F%96%E5%A4%B4%E6%9D%A1%E5%8F%B7%E6%96%87%E7%AB%A0)
-- [获取段子](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/_edit#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90)
- - [获取段子内容](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/_edit#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90%E5%86%85%E5%AE%B9)
- - [获取段子评论](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/_edit#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90%E8%AF%84%E8%AE%BA)
+- [获取段子](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90)
+ - [获取段子内容](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90%E5%86%85%E5%AE%B9)
+ - [获取段子评论](https://github.com/iMeiji/Toutiao/wiki/%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1Api%E5%88%86%E6%9E%90/#%E8%8E%B7%E5%8F%96%E6%AE%B5%E5%AD%90%E8%AF%84%E8%AE%BA)
 
 ## 获取新闻标题
 ### 普通用法
